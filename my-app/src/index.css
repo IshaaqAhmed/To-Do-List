@@ -1,0 +1,53 @@
+
+.To-Do-List{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+h1{
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+button{
+  font-size: 18px;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: black;
+ 
+}
+input[type="text"]{
+  font-size: 18px;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 300px;
+}
+ol{
+  padding: 0;
+}
+li{
+  font-size: 18px;
+  padding: 8px;
+  margin-bottom: 3px;
+  border: 1px solid black;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  
+}
+.text{
+  flex: 1;
+}
+.deleteButton, .upButton, .downButton{
+  font-size: 14px;
+  padding: 5px 10px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 5px;
+}
